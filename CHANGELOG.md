@@ -12,6 +12,8 @@ major.minor tracks the spec it declares — `0.15.x` declares spec `0.15`.
 
 ## Unreleased
 
+## [0.44.0] — 2026-11-28
+
 - **Declares spec ⟨0.44⟩.** No behaviour change; the version strings move with the family floor.
 
 ## [0.43.0] — 2026-11-19
